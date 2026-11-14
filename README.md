@@ -119,7 +119,7 @@ Data-driven automation project focused on:
   <img src="https://img.shields.io/badge/Kaggle-111111?style=for-the-badge&logo=kaggle"/>
 </a>
 
-<a href="mailto:john750wick030@gmail.com">
+<a href="mailto:kamalpandey12345coc@gmail.com">
   <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail"/>
 </a>
 
