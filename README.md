@@ -34,7 +34,7 @@ Software Engineering Intern at Telite Systems Pvt Ltd (Feb 2026 – Jul 2026)
 - Built core features of a multi-tenant LMS for company and college organizations, in a 4-person team moving from a Moodle prototype to a custom platform
 - Developed 15+ FastAPI / PostgreSQL REST endpoints (courses, quizzes, enrolments, assignments, gradebook, notifications, admin) and responsive React UI components
 - Implemented JWT auth with role-based, organization-scoped permissions, and isolated tenants through `org_id` and PostgreSQL row-level security
-- Containerized the platform with Docker Compose (6 services)
+- Containerized the platform into 6 Docker Compose services and deployed it to AWS EC2 behind Nginx.
 - Deployed to AWS EC2 over SSH with an Nginx-fronted frontend, and fixed GitHub Actions CI/CD failures
 
 ---
