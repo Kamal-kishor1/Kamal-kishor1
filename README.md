@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://my-portfolio-john-ea11.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-my--portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
-  <a href="https://www.linkedin.com/in/kamal-kishor-47b63a258/"><img src="https://img.shields.io/badge/LinkedIn-Kamal%20Kishor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kamalkishor-jw/"><img src="https://img.shields.io/badge/LinkedIn-Kamal%20Kishor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:kamalpandey12345coc@gmail.com"><img src="https://img.shields.io/badge/Email-kamalpandey12345coc@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Uttarakhand-India-2ecc71?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
@@ -34,7 +34,7 @@ Software Engineering Intern at Telite Systems Pvt Ltd (Feb 2026 – Jul 2026)
 - Built core features of a multi-tenant LMS for company and college organizations, in a 4-person team moving from a Moodle prototype to a custom platform
 - Developed 15+ FastAPI / PostgreSQL REST endpoints (courses, quizzes, enrolments, assignments, gradebook, notifications, admin) and responsive React UI components
 - Implemented JWT auth with role-based, organization-scoped permissions, and isolated tenants through `org_id` and PostgreSQL row-level security
-- Containerized the platform with Docker Compose (8 services across dev, production and observability setups)
+- Containerized the platform with Docker Compose (6 services)
 - Deployed to AWS EC2 over SSH with an Nginx-fronted frontend, and fixed GitHub Actions CI/CD failures
 
 ---
